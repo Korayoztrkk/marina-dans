@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marina Dans Akademi · Mezitli, Mersin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sea:#113a57;--sea2:#1d5577;--deep:#0b2638;--coral:#f0664a;--coral2:#d9533a;--sand:#f7f0e5;--sand2:#efe4d3;--ink:#1b2a35;--mut:#5d6b75;--ln:#e2d6c3;--ok:#2f8a5f;--no:#c2453a;--wait:#c98a1c;
+--d:"Fraunces",Georgia,serif;--s:"Manrope",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:400 16px/1.65 var(--s);background:var(--sand);color:var(--ink);-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.demo{background:var(--deep);color:#cfe0ea;font-size:12px;text-align:center;padding:6px 12px}
+header{position:sticky;top:0;z-index:30;background:rgba(247,240,229,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+header .wrap{display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{flex:0 0 42px}
+.logo b{font:600 22px/1 var(--d);color:var(--sea);letter-spacing:-.01em;display:block}
+.logo small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+nav{display:flex;gap:24px;margin-left:auto;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--sea)}
+.hb{display:flex;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--coral);color:#fff;border:2px solid var(--coral);padding:11px 20px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--coral2);border-color:var(--coral2)}
+.btn.line{background:transparent;color:var(--sea);border-color:var(--sea)}
+.btn.line:hover{background:var(--sea);color:#fff}
+.btn.sea{background:var(--sea);border-color:var(--sea)}
+.btn.sm{padding:7px 14px;font-size:13px}
+
+/* hero */
+.hero{background:var(--sea);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;padding-top:70px;padding-bottom:130px}
+.eyb{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ffb8a6}
+.hero h1{font:400 clamp(46px,6.4vw,84px)/1.02 var(--d);letter-spacing:-.02em;margin:16px 0 22px}
+.hero h1 em{font-style:italic;color:#ffcfbf}
+.hero p{color:#cfe0ea;font-size:18px;max-width:500px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero .btn.line{color:#fff;border-color:#ffffff66}.hero .btn.line:hover{background:#fff;color:var(--sea)}
+.disc{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
+.disc span{border:1px solid #ffffff40;border-radius:999px;padding:5px 14px;font-size:14px;color:#e6f0f5}
+.card{background:#fff;color:var(--ink);border-radius:22px;padding:26px;box-shadow:0 20px 50px #0003;position:relative}
+.card h3{font:600 24px/1.2 var(--d);color:var(--sea)}
+.card .row{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--sand2);font-size:15px}
+.card .row:last-of-type{border:0}
+.card .row b{font-weight:700}
+.open{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--ok);margin:6px 0 12px}
+.open i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.cafe{margin-top:14px;background:var(--sand);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--mut)}
+.cafe b{color:var(--ink)}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:90px;display:block}
+
+/* sections */
+section.s{padding:90px 0}
+.sh{max-width:640px;margin-bottom:44px}
+.sh .k{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--coral)}
+.sh h2{font:400 clamp(36px,4.6vw,56px)/1.08 var(--d);color:var(--sea);letter-spacing:-.015em;margin-top:8px}
+.sh h2 em{font-style:italic;color:var(--coral)}
+.sh p{color:var(--mut);margin-top:12px;font-size:17px}
+
+.br{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.b{background:#fff;border:1px solid var(--ln);border-radius:20px;padding:26px;display:flex;flex-direction:column;transition:.2s}
+.b:hover{transform:translateY(-3px);box-shadow:0 12px 30px #11395714}
+.b .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;margin-bottom:16px}
+.b h3{font:600 26px/1.15 var(--d);color:var(--sea)}
+.b .age{display:inline-block;font-size:12px;font-weight:700;background:var(--sand);color:var(--sea2);padding:3px 10px;border-radius:999px;margin:8px 0 10px}
+.b p{color:var(--mut);font-size:15px;flex:1}
+.b a{margin-top:16px;font-weight:700;color:var(--coral);text-decoration:none}
+.b.x{background:var(--sea);color:#fff;border-color:var(--sea)}.b.x h3{color:#fff}.b.x p{color:#cfe0ea}.b.x a{color:#ffcfbf}
+
+.why{background:#fff}
+.wg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.wl{display:grid;gap:22px}
+.w{display:grid;grid-template-columns:48px 1fr;gap:16px}
+.w .n{width:48px;height:48px;border-radius:50%;background:var(--sand);color:var(--coral);display:grid;place-items:center;font:600 20px var(--d)}
+.w h4{font:600 20px var(--d);color:var(--sea)}
+.w p{color:var(--mut);font-size:15px}
+.score{background:var(--sand);border-radius:26px;padding:34px;position:relative;overflow:hidden}
+.score .big{font:400 110px/.9 var(--d);color:var(--sea)}
+.score .st{color:var(--coral);font-size:22px;letter-spacing:3px;margin:6px 0 10px}
+.score p{color:var(--mut);max-width:380px}
+.score blockquote{margin-top:22px;padding-top:18px;border-top:1px solid var(--ln);font:italic 400 20px/1.45 var(--d);color:var(--ink)}
+.score small{display:block;margin-top:10px;color:var(--mut);font-size:13px}
+
+.hours{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.h{background:#fff;border:1px solid var(--ln);border-radius:20px;padding:24px}
+.h h4{font:600 20px var(--d);color:var(--sea);margin-bottom:10px}
+.h div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--ln);font-size:15px}
+.h div:last-child{border:0}
+.h b{font-weight:700}
+
+/* booking */
+#deneme{background:var(--sand2)}
+.book{display:grid;grid-template-columns:1fr 340px;gap:30px;align-items:start}
+.book>*{min-width:0}
+.fb{background:#fff;border-radius:24px;padding:34px;border:1px solid var(--ln)}
+.st{padding-bottom:26px;margin-bottom:26px;border-bottom:1px solid var(--sand2)}
+.st h4{font:600 21px var(--d);color:var(--sea);margin-bottom:14px;display:flex;gap:10px;align-items:center}
+.st h4 span{width:28px;height:28px;border-radius:50%;background:var(--coral);color:#fff;font:700 14px var(--s);display:grid;place-items:center}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{border:2px solid var(--ln);background:#fff;border-radius:14px;padding:12px 14px;text-align:left;cursor:pointer}
+.opt b{display:block;font-weight:700}
+.opt small{color:var(--mut);font-size:13px}
+.opt[aria-pressed=true]{border-color:var(--sea);background:var(--sea);color:#fff}.opt[aria-pressed=true] small{color:#cfe0ea}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
+.dy{flex:0 0 70px;border:2px solid var(--ln);background:#fff;border-radius:14px;padding:8px 4px;text-align:center;cursor:pointer;line-height:1.25}
+.dy span{display:block;font-size:12px;color:var(--mut)}
+.dy b{display:block;font:600 26px/1.1 var(--d);color:var(--sea)}
+.dy[aria-pressed=true]{background:var(--coral);border-color:var(--coral)}.dy[aria-pressed=true] *{color:#fff}
+.dy:disabled{opacity:.35;cursor:not-allowed}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.sl{border:2px solid var(--ln);background:#fff;border-radius:12px;padding:10px;cursor:pointer;text-align:center}
+.sl b{display:block;font:600 20px var(--d);color:var(--sea)}
+.sl span{font-size:12px;color:var(--mut)}
+.sl[aria-pressed=true]{background:var(--sea);border-color:var(--sea)}.sl[aria-pressed=true] *{color:#fff}
+.sl:disabled{opacity:.45;cursor:not-allowed}.sl:disabled b{text-decoration:line-through}
+.hint{font-size:14px;color:var(--mut);margin-top:10px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label.f{display:block;font-size:13px;font-weight:700;margin-bottom:6px;color:var(--ink)}
+.i{width:100%;border:2px solid var(--ln);background:#fff;border-radius:12px;padding:11px 13px;font-size:16px;outline:none}
+.i:focus{border-color:var(--sea)}
+.chk{display:flex;gap:10px;font-size:14px;color:var(--mut);margin-top:12px;align-items:flex-start}
+.chk input{margin-top:4px;accent-color:var(--coral)}
+.err{color:var(--no);font-size:14px;min-height:22px;margin:10px 0}
+.kid[hidden]{display:none}
+.book aside{position:sticky;top:96px}
+.tk{background:var(--sea);color:#fff;border-radius:24px;padding:26px}
+.tk h3{font:600 24px var(--d)}
+.tk .sub{color:#cfe0ea;font-size:13px}
+.tk dl{margin-top:16px}
+.tk dl div{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid #ffffff22;font-size:14px}
+.tk dt{color:#cfe0ea}.tk dd{text-align:right;font-weight:700}
+.q{margin-top:14px;background:#fff;border:1px solid var(--ln);border-radius:20px;padding:22px}
+.q h3{font:600 20px var(--d);color:var(--sea);margin-bottom:10px}
+.q form{display:flex;gap:8px}.q .i{padding:9px 11px}
+.qr{font-size:14px;margin-top:10px}.qr .row{padding:10px 0;border-top:1px solid var(--sand2)}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:currentColor}
+.badge span{color:#fff}
+.b-wait{color:var(--wait)}.b-ok{color:var(--ok)}.b-no{color:var(--no)}
+.done .big{font:600 44px/1.05 var(--d);color:var(--sea);margin:10px 0 4px}
+.dd{margin-top:16px;border-top:2px solid var(--sea)}
+.dd div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--sand2);font-size:15px}
+.dd dt{color:var(--mut)}.dd dd{font-weight:700;text-align:right}
+
+.ct{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ct div{background:#fff;border:1px solid var(--ln);border-radius:20px;padding:22px}
+.ct b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);margin-bottom:6px}
+.ct span{font:600 22px/1.3 var(--d);color:var(--sea)}
+footer{background:var(--deep);color:#9fb6c5;font-size:13px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* staff */
+#staff{display:none;padding:34px 0 80px;min-height:80vh}
+body.staff #site{display:none}body.staff #staff{display:block}
+.back{font-weight:700;color:var(--sea);text-decoration:none}
+.login{max-width:420px;margin:56px auto;background:#fff;border:1px solid var(--ln);border-radius:24px;padding:38px}
+.login h2{font:600 36px/1.1 var(--d);color:var(--sea);margin-bottom:6px}
+.login .f{margin-top:16px}.login .btn{width:100%;margin-top:22px;padding:13px}
+.di{font-size:13px;color:var(--mut);margin-top:14px}
+.ptop{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:26px 0 22px}
+.ptop h2{font:600 44px/1.05 var(--d);color:var(--sea)}
+.ptop p{color:var(--mut);margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.stat{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:18px 20px}
+.stat b{display:block;font:600 42px/1 var(--d);color:var(--sea)}
+.stat span{font-size:13px;color:var(--mut)}
+.stat.c{background:var(--coral);border-color:var(--coral)}.stat.c b,.stat.c span{color:#fff}
+.flt{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.tab{border:2px solid var(--ln);background:#fff;border-radius:999px;padding:7px 16px;font-weight:700;font-size:14px;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+.flt select{margin-left:auto;border:2px solid var(--ln);background:#fff;border-radius:999px;padding:7px 14px;font-size:14px}
+.tbl{background:#fff;border:1px solid var(--ln);border-radius:20px;overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:900px}
+th{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);padding:14px 16px;border-bottom:1px solid var(--ln)}
+td{padding:13px 16px;border-bottom:1px solid var(--sand2);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+td small{display:block;color:var(--mut)}
+td .w{font:600 18px var(--d);color:var(--sea);white-space:nowrap}
+td:nth-child(5){white-space:nowrap}
+.acts{display:flex;gap:6px}
+.acts button{border:2px solid var(--ln);background:#fff;border-radius:999px;padding:6px 13px;font-size:13px;font-weight:700;cursor:pointer}
+.acts .ok{border-color:var(--ok);color:var(--ok)}.acts .ok:hover{background:var(--ok);color:#fff}
+.acts .no{border-color:var(--no);color:var(--no)}.acts .no:hover{background:var(--no);color:#fff}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:var(--sea);color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;z-index:60;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:980px){
+  nav{display:none}.hb{margin-left:auto}
+  .hero .wrap{grid-template-columns:1fr;padding-bottom:110px}
+  .br{grid-template-columns:1fr 1fr}.wg{grid-template-columns:1fr}.hours{grid-template-columns:1fr}
+  .book{grid-template-columns:1fr}.book aside{position:static}
+  .ct{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  .wrap{padding:0 18px}header .wrap{gap:10px}
+  .logo small{display:none}.logo b{font-size:19px}.logo svg{flex-basis:36px;width:36px}
+  .hb{gap:6px}.hb .btn{padding:7px 11px;font-size:12px}
+  .br,.opts,.g2{grid-template-columns:1fr}.opts.two{grid-template-columns:1fr 1fr}
+  .fb{padding:22px 16px}
+  .flt select{margin-left:0;width:100%}.flt .tab{flex:1;padding:7px 4px}
+  .ptop{flex-direction:column;align-items:flex-start}.ptop h2{font-size:36px}
+  .tbl{background:transparent;border:0;border-radius:0;overflow:visible}
+  table{min-width:0}thead{display:none}table,tbody{display:block}
+  tbody tr{display:block;background:#fff;border:1px solid var(--ln);border-radius:16px;padding:14px 16px;margin-bottom:10px}
+  td{display:flex;justify-content:flex-end;align-items:baseline;gap:6px;padding:6px 0;border:0;text-align:right;white-space:normal!important}
+  td::before{content:attr(data-l);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-right:auto;padding-right:10px;text-align:left}
+  td small{display:inline}td small::before{content:"· "}
+  td.wh{display:block;text-align:left;border-bottom:1px solid var(--sand2);padding-bottom:10px;margin-bottom:6px}
+  td.wh small{display:block}td.wh small::before,td.wh::before,td.ac::before{content:none;display:none}
+  td.ac{display:block;padding-top:10px}td.ac .acts button{flex:1;padding:10px}
+  .tbl td.empty{display:block;text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="demo">Örnek tasarımdır · Marina Dans Akademi için Koray tarafından hazırlanmıştır · Gerçek kayıt alınmaz</div>
+<header><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 42 42" width="42" height="42" aria-hidden="true"><circle cx="21" cy="21" r="21" fill="#113a57"/><path d="M7 25c3.5-3 7-3 10.5 0s7 3 10.5 0 7-3 7.5-1" fill="none" stroke="#f0664a" stroke-width="2.6" stroke-linecap="round"/><path d="M9 18.5c3-2.4 6-2.4 9 0s6 2.4 9 0 4.6-2 6-1" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".75"/></svg><span><b>Marina Dans</b><small>Akademi · Mersin</small></span></a>
+  <nav><a href="#branslar">Branşlar</a><a href="#neden">Neden biz</a><a href="#saatler">Saatler</a><a href="#iletisim">İletişim</a></nav>
+  <div class="hb"><a class="btn" href="#deneme">Deneme dersi</a><a class="btn line" href="#personel">Personel girişi</a></div>
+</div></header>
+
+<div id="site">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyb">Mezitli · Viranşehir</div>
+      <h1>Dans, bale ve müzik <em>aynı çatı altında.</em></h1>
+      <p>Bale, modern dans, jimnastik, yoga ve piyano. Çocuğunuz derse girerken siz aşağıdaki bahçeli kafede kahvenizi için.</p>
+      <div class="cta"><a class="btn" href="#deneme">Ücretsiz deneme dersi al</a><a class="btn line" href="#branslar">Branşları gör</a></div>
+      <div class="disc"><span>Bale</span><span>Modern dans</span><span>Jimnastik</span><span>Yoga</span><span>Piyano</span></div>
+    </div>
+    <div class="card">
+      <h3>Bugün akademide</h3>
+      <div class="open" id="openNow"><i></i><span>Açık</span></div>
+      <div id="todayList"></div>
+      <div class="cafe"><b>Bahçeli kafe:</b> Ders boyunca bekleyen veliler için alt katta.</div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C 180 10 360 10 540 45 S 900 85 1080 50 S 1350 15 1440 40 L1440 90 L0 90Z" fill="#f7f0e5"/></svg>
+</section>
+
+<section class="s" id="branslar"><div class="wrap">
+  <div class="sh"><div class="k">Branşlar</div><h2>Her yaşa uygun <em>bir ders</em> var</h2><p>4 yaşından yetişkinlere kadar. Hangisinin uygun olduğundan emin değilseniz deneme dersinde birlikte karar veriyoruz.</p></div>
+  <div class="br" id="br"></div>
+</div></section>
+
+<section class="s why" id="neden"><div class="wrap wg">
+  <div>
+    <div class="sh" style="margin-bottom:30px"><div class="k">Neden Marina</div><h2>Veliler bizi <em>neden</em> seçiyor?</h2></div>
+    <div class="wl">
+      <div class="w"><div class="n">1</div><div><h4>İlgili ve deneyimli eğitmenler</h4><p>Her branşta alanında uzman hocalar, küçük gruplarla çalışıyor.</p></div></div>
+      <div class="w"><div class="n">2</div><div><h4>Beklerken rahat edin</h4><p>Alt katta bahçeli kafe var; ders bitene kadar içiniz rahat beklersiniz.</p></div></div>
+      <div class="w"><div class="n">3</div><div><h4>Ulaşımı kolay</h4><p>Mezitli Viranşehir'de, toplu taşımaya yakın.</p></div></div>
+      <div class="w"><div class="n">4</div><div><h4>Kardeşler aynı yerde</h4><p>Biri balede, diğeri piyanoda; aynı gün, aynı adreste.</p></div></div>
+    </div>
+  </div>
+  <div class="score">
+    <div class="big">4.7</div><div class="st">★★★★★</div>
+    <p>Google'da 55 yorum. Veliler en çok eğitmenlerin ilgisini ve bekleme alanını anlatıyor.</p>
+    <blockquote>Velilerimizden biri burayı tek kelimeyle "mükemmel bir yer" diye anlatmış.</blockquote>
+    <small>Kaynak: Google İşletme Profili yorumları</small>
+  </div>
+</div></section>
+
+<section class="s" id="saatler"><div class="wrap">
+  <div class="sh"><div class="k">Saatler</div><h2>Ne zaman <em>açığız?</em></h2><p>Pazar günleri kapalıyız. Çocuk grupları genelde okul sonrası ve cumartesi.</p></div>
+  <div class="hours">
+    <div class="h"><h4>Akademi</h4><div><span>Pazartesi – Cumartesi</span><b>10.00 – 21.00</b></div><div><span>Pazar</span><b>Kapalı</b></div></div>
+    <div class="h"><h4>Deneme dersi saatleri</h4><div><span>Hafta içi çocuk grupları</span><b>16.00 – 19.00</b></div><div><span>Yetişkin yoga</span><b>10.00 · 19.30</b></div><div><span>Cumartesi</span><b>10.00 – 16.00</b></div></div>
+  </div>
+</div></section>
+
+<section class="s" id="deneme"><div class="wrap">
+  <div class="sh"><div class="k">Deneme dersi</div><h2>İlk ders <em>bizden</em></h2><p>Branşı ve saati seçin, yerinizi ayırtın. Her saate tek deneme kaydı alınır; ekibimiz onaylayınca sizi arar.</p></div>
+  <div class="book">
+    <div class="fb" id="fb"><form id="form" novalidate>
+      <div class="st"><h4><span>1</span>Branş</h4><div class="opts" id="opts"></div></div>
+      <div class="st"><h4><span>2</span>Kimin için?</h4><div class="opts two" id="who"></div></div>
+      <div class="st"><h4><span>3</span>Gün</h4><div class="days" id="days"></div></div>
+      <div class="st"><h4><span>4</span>Saat</h4><div class="slots" id="slots"></div><p class="hint" id="hint">Önce bir branş seçin.</p></div>
+      <div class="st" style="border:0;margin-bottom:0"><h4><span>5</span>Bilgiler</h4>
+        <div class="g2 kid" id="kidRow"><div><label class="f" for="cad">Çocuğun adı</label><input class="i" id="cad"></div><div><label class="f" for="yas">Yaşı</label><select class="i" id="yas"><option value="">Seçin</option></select></div></div>
+        <div class="g2" style="margin-top:14px"><div><label class="f" for="ad" id="adL">Veli adı soyadı</label><input class="i" id="ad" autocomplete="name"></div><div><label class="f" for="tel">Telefon</label><input class="i" id="tel" inputmode="tel" placeholder="05XX XXX XX XX"></div></div>
+        <div style="margin-top:14px"><label class="f" for="not">Not <span style="font-weight:400;color:var(--mut)">(isteğe bağlı)</span></label><input class="i" id="not" placeholder="Örn. daha önce bale yaptı, sağlık durumu"></div>
+        <label class="chk"><input type="checkbox" id="kvkk"> KVKK Aydınlatma Metni'ni okudum.</label>
+      </div>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" type="submit" style="width:100%;padding:15px;font-size:16px">Deneme dersini ayırt</button>
+    </form></div>
+    <aside>
+      <div class="tk"><h3>Seçiminiz</h3><p class="sub">Seçtikçe burada görünür.</p>
+        <dl><div><dt>Branş</dt><dd id="sB">—</dd></div><div><dt>Öğrenci</dt><dd id="sW">—</dd></div><div><dt>Tarih</dt><dd id="sT">—</dd></div><div><dt>Saat</dt><dd id="sS">—</dd></div><div><dt>Ücret</dt><dd>Deneme ücretsiz</dd></div></dl></div>
+      <div class="q"><h3>Kaydımı sorgula</h3><form id="qf"><input class="i" id="qtel" inputmode="tel" placeholder="05XX XXX XX XX" aria-label="Telefon"><button class="btn sea sm" type="submit">Sorgula</button></form><div class="qr" id="qr"></div></div>
+    </aside>
+  </div>
+</div></section>
+
+<section class="s" id="iletisim" style="padding-top:70px"><div class="wrap">
+  <div class="sh"><div class="k">İletişim</div><h2>Gelin, <em>tanışalım</em></h2></div>
+  <div class="ct">
+    <div><b>Telefon · WhatsApp</b><span>0530 166 33 04</span></div>
+    <div><b>Adres</b><span>Viranşehir, Mezitli / Mersin</span></div>
+    <div><b>Instagram</b><span>@marinadansakademi</span></div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© Marina Dans Akademi · Mezitli, Mersin</span><span><a href="#deneme">Deneme dersi</a> · <a href="#personel">Personel girişi</a></span></div></footer>
+</div>
+
+<div id="staff"><div class="wrap">
+  <a class="back" href="#top">← Siteye dön</a>
+  <div class="login" id="lb"><h2>Personel girişi</h2><p style="color:var(--mut)">Deneme dersi kayıtlarını görmek için giriş yapın.</p>
+    <form id="lf"><div class="f"><label class="f" for="ku">Kullanıcı adı</label><input class="i" id="ku" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false"></div>
+    <div class="f"><label class="f" for="pw">Şifre</label><input class="i" id="pw" type="password" autocomplete="current-password"></div>
+    <p class="err" id="le"></p><button class="btn" type="submit">Giriş yap</button></form>
+    <p class="di">Demo giriş bilgileri: <b>personel</b> / <b>1234</b></p></div>
+  <div id="pn" hidden>
+    <div class="ptop"><div><h2>Deneme dersi kayıtları</h2><p>Hoş geldiniz, Marina Dans Akademi ekibi. Onayladığınız kayıtların velisini arayarak saati teyit edebilirsiniz.</p></div><button class="btn line sm" id="lo">Çıkış yap</button></div>
+    <div class="stats" id="stats"></div>
+    <div class="flt"><button class="tab" data-f="all" aria-pressed="true">Tümü</button><button class="tab" data-f="bekliyor" aria-pressed="false">Bekleyen</button><button class="tab" data-f="onay" aria-pressed="false">Onaylanan</button><button class="tab" data-f="red" aria-pressed="false">Reddedilen</button><select id="df" aria-label="Gün"></select></div>
+    <div class="tbl"><table><thead><tr><th>Tarih / saat</th><th>Branş</th><th>Öğrenci</th><th>Veli / kişi</th><th>Telefon</th><th>Durum</th><th>İşlem</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const IC={
+ bale:'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#f0664a" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v6m0 0-4 7m4-7 4 7M6 9.5c2 1 4 1.2 6 1.2s4-.2 6-1.2"/></svg>',
+ modern:'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#1d5577" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="4.5" r="2"/><path d="M9 7l2 6-3 7m3-7 5 2 3-3M9 9 4 7"/></svg>',
+ jim:'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#2f8a5f" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="18.5" r="2"/><path d="M12 16V9M5 4l7 5 7-5"/></svg>',
+ yoga:'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#c98a1c" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v6M5 10l7 3 7-3M7 19l5-3 5 3"/></svg>',
+ piyano:'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#113a57" stroke-width="1.8"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7.5 6v7M12 6v7M16.5 6v7M5.3 13v5M9.8 13v5M14.2 13v5M18.7 13v5"/></svg>'};
+const BG={bale:"#fde8e2",modern:"#e3eef5",jim:"#e1f1e8",yoga:"#fbf0da",piyano:"#e6ebf0"};
+const B={
+ bale:{ad:"Bale",yas:"4 – 14 yaş",grup:"cocuk",acik:"Klasik bale temelleri, duruş ve esneklik. Küçükler için oyunla başlayan dersler."},
+ modern:{ad:"Modern Dans",yas:"7 yaş ve üstü",grup:"cocuk",acik:"Ritim, koreografi ve sahne. Gösterilere hazırlanan gruplar."},
+ jim:{ad:"Jimnastik",yas:"4 – 12 yaş",grup:"cocuk",acik:"Denge, kuvvet ve esneklik. Takla ve temel hareketler güvenli zeminde."},
+ yoga:{ad:"Yoga",yas:"Yetişkin",grup:"yetiskin",acik:"Sabah ve akşam grupları. Nefes, esneme ve rahatlama."},
+ piyano:{ad:"Piyano",yas:"5 yaş ve üstü · bire bir",grup:"hepsi",acik:"Bire bir derslerle nota okumadan ilk parçalara."}
+};
+const WEEK={bale:["16.00","17.00"],modern:["17.00","18.00"],jim:["16.00","18.00"],yoga:["10.00","19.30"],piyano:["15.00","16.00","17.00","18.00","19.00"]};
+const SAT={bale:["10.00","11.00"],modern:["12.00","13.00"],jim:["10.00","14.00"],yoga:["10.00"],piyano:["11.00","12.00","13.00","14.00","15.00"]};
+const GUN=["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"],GK=["Paz","Pzt","Sal","Çar","Per","Cum","Cmt"],AY=["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const fi=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const tr=s=>{const d=fi(s);return String(d.getDate()).padStart(2,"0")+"."+String(d.getMonth()+1).padStart(2,"0")+"."+d.getFullYear()};
+const trL=s=>tr(s)+" "+GUN[fi(s).getDay()];
+const dg=s=>s.replace(/\D/g,"");
+const fmt=v=>{let d=dg(v).slice(0,11);if(d&&d[0]!=="0")d=("0"+d).slice(0,11);return[d.slice(0,4),d.slice(4,7),d.slice(7,9),d.slice(9,11)].filter(Boolean).join(" ")};
+const slotsOf=(k,ds)=>{const g=fi(ds).getDay();return g===0?[]:g===6?SAT[k]:WEEK[k]};
+const KEY="marinadans-demo-v1";
+const today=new Date();today.setHours(0,0,0,0);
+function seed(){const g=[];const d=new Date(today);while(g.length<4){d.setDate(d.getDate()+1);if(d.getDay()!==0)g.push(iso(d))}
+ const s=(k,i,n)=>slotsOf(k,g[i])[n]||slotsOf(k,g[i])[0];
+ return[
+ {id:"M-101",k:"bale",t:g[0],s:s("bale",0,0),kim:"cocuk",cocuk:"Defne",yas:"6",ad:"Ayşe Kılıç",tel:"0532 111 22 33",not:"",d:"bekliyor"},
+ {id:"M-102",k:"piyano",t:g[0],s:s("piyano",0,1),kim:"cocuk",cocuk:"Ali",yas:"8",ad:"Murat Yıldız",tel:"0544 222 33 44",not:"",d:"onay"},
+ {id:"M-103",k:"yoga",t:g[1],s:s("yoga",1,0),kim:"kendim",cocuk:"",yas:"",ad:"Selin Aydın",tel:"0505 333 44 55",not:"Bel fıtığı var",d:"onay"},
+ {id:"M-104",k:"jim",t:g[1],s:s("jim",1,0),kim:"cocuk",cocuk:"Eylül",yas:"5",ad:"Zeynep Acar",tel:"0538 444 55 66",not:"",d:"bekliyor"},
+ {id:"M-105",k:"modern",t:g[2],s:s("modern",2,0),kim:"cocuk",cocuk:"Ela",yas:"11",ad:"Hande Er",tel:"0553 555 66 77",not:"2 yıl dans yaptı",d:"red"},
+ {id:"M-106",k:"bale",t:g[3],s:s("bale",3,1),kim:"cocuk",cocuk:"Defne",yas:"6",ad:"Ayşe Kılıç",tel:"0532 111 22 33",not:"",d:"bekliyor"}]}
+let data;try{data=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!Array.isArray(data))data=seed();
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}};
+const taken=(k,t,s,ex)=>data.some(r=>r!==ex&&r.k===k&&r.t===t&&r.s===s&&r.d!=="red");
+const ST={bekliyor:["Onay bekliyor","b-wait"],onay:["Onaylandı","b-ok"],red:["Reddedildi","b-no"]};
+const badge=d=>`<span class="badge ${ST[d][1]}"><span>${ST[d][0]}</span></span>`;
+let tt;const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2200)};
+const stu=r=>r.kim==="cocuk"?`${r.cocuk} (${r.yas} yaş)`:"Kendisi";
+
+/* hero today */
+(()=>{const g=today.getDay(),n=new Date(),m=n.getHours()*60+n.getMinutes(),ds=iso(today);
+ const open=g!==0&&m>=600&&m<1260;$("#openNow").innerHTML=`<i></i><span>${g===0?"Bugün kapalı · Pazartesi 10.00'da açılıyoruz":open?"Şu an açık · 21.00'e kadar":"Şu an kapalı · Açılış 10.00"}</span>`;if(!open)$("#openNow").style.color="#c98a1c";
+ if(g===0){$("#todayList").innerHTML='<div class="row"><span>Pazar</span><b>Kapalı</b></div>';return}
+ const L=[];Object.keys(B).forEach(k=>slotsOf(k,ds).slice(0,1).forEach(s=>L.push([s,k])));L.sort();
+ $("#todayList").innerHTML=L.map(([s,k])=>`<div class="row"><span>${s} · ${B[k].ad}</span><b style="color:${taken(k,ds,s)?"#c2453a":"#2f8a5f"}">${taken(k,ds,s)?"Dolu":"Deneme var"}</b></div>`).join("")})();
+
+/* branşlar */
+$("#br").innerHTML=Object.entries(B).map(([k,b])=>`<div class="b"><div class="ic" style="background:${BG[k]}">${IC[k]}</div><h3>${b.ad}</h3><span class="age">${b.yas}</span><p>${b.acik}</p><a href="#deneme" data-pick="${k}">Deneme dersi al →</a></div>`).join("")+`<div class="b x"><h3>Kararsız mısınız?</h3><span class="age" style="background:#ffffff1f;color:#fff">Tüm yaşlar</span><p>Arayın, çocuğunuzun yaşına ve ilgisine göre hangi branşın uygun olduğunu birlikte konuşalım.</p><a href="#iletisim">0530 166 33 04 →</a></div>`;
+$("#br").addEventListener("click",e=>{const a=e.target.closest("[data-pick]");if(a){sel.k=a.dataset.pick;sel.t=null;sel.s=null;autoWho();rAll()}});
+
+/* görünüm */
+function show(){const st=location.hash==="#personel";document.body.classList.toggle("staff",st);if(st){scrollTo(0,0);rPanel()}else if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}}
+addEventListener("hashchange",show);
+
+/* form */
+const sel={k:null,kim:null,t:null,s:null};
+const days=[];{const d=new Date(today);for(let i=0;i<14;i++){days.push(iso(d));d.setDate(d.getDate()+1)}}
+for(let a=4;a<=17;a++)$("#yas").insertAdjacentHTML("beforeend",`<option value="${a}">${a} yaş</option>`);
+function autoWho(){if(!sel.k)return;const g=B[sel.k].grup;if(g==="cocuk")sel.kim="cocuk";else if(g==="yetiskin")sel.kim="kendim"}
+function rOpts(){$("#opts").innerHTML=Object.entries(B).map(([k,b])=>`<button type="button" class="opt" data-k="${k}" aria-pressed="${sel.k===k}"><b>${b.ad}</b><small>${b.yas}</small></button>`).join("");
+ $("#who").innerHTML=[["cocuk","Çocuğum için","Veli olarak kayıt"],["kendim","Kendim için","Yetişkin öğrenci"]].map(([v,a,b])=>`<button type="button" class="opt" data-w="${v}" aria-pressed="${sel.kim===v}"><b>${a}</b><small>${b}</small></button>`).join("");
+ $("#kidRow").hidden=sel.kim!=="cocuk";$("#adL").textContent=sel.kim==="kendim"?"Adınız soyadınız":"Veli adı soyadı"}
+function rDays(){$("#days").innerHTML=days.map(s=>{const d=fi(s);const ok=d.getDay()!==0;return`<button type="button" class="dy" data-d="${s}" aria-pressed="${sel.t===s}" ${ok?"":"disabled"}><span>${GK[d.getDay()]}</span><b>${d.getDate()}</b><span>${AY[d.getMonth()]}</span></button>`}).join("")}
+function rSlots(){const h=$("#hint");if(!sel.k||!sel.t){$("#slots").innerHTML="";h.textContent=!sel.k?"Önce bir branş seçin.":"Şimdi bir gün seçin.";return}
+ const now=new Date(),isT=sel.t===iso(today);let free=0;const L=slotsOf(sel.k,sel.t);
+ $("#slots").innerHTML=L.map(s=>{const[hh,mm]=s.split(".").map(Number);const past=isT&&hh*60+mm<=now.getHours()*60+now.getMinutes();const full=taken(sel.k,sel.t,s);const dis=past||full;if(!dis)free++;
+  return`<button type="button" class="sl" data-s="${s}" aria-pressed="${sel.s===s}" ${dis?"disabled":""}><b>${s}</b><span>${past?"geçti":full?"dolu":"müsait"}</span></button>`}).join("");
+ h.textContent=free?`${trL(sel.t)} · ${B[sel.k].ad} deneme dersi`:"Bu günde boş saat yok, başka bir gün seçin."}
+function rSum(){$("#sB").textContent=sel.k?B[sel.k].ad:"—";$("#sW").textContent=sel.kim?(sel.kim==="cocuk"?(($("#cad").value.trim()||"Çocuğunuz")+($("#yas").value?" · "+$("#yas").value+" yaş":"")):"Kendiniz"):"—";$("#sT").textContent=sel.t?trL(sel.t):"—";$("#sS").textContent=sel.s||"—"}
+function rAll(){rOpts();rDays();rSlots();rSum()}
+$("#opts").addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b)return;sel.k=b.dataset.k;sel.s=null;autoWho();rAll()});
+$("#who").addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b)return;sel.kim=b.dataset.w;rOpts();rSum()});
+$("#days").addEventListener("click",e=>{const b=e.target.closest(".dy");if(!b||b.disabled)return;sel.t=b.dataset.d;sel.s=null;rDays();rSlots();rSum()});
+$("#slots").addEventListener("click",e=>{const b=e.target.closest(".sl");if(!b||b.disabled)return;sel.s=b.dataset.s;rSlots();rSum()});
+["#cad","#yas"].forEach(s=>$(s).addEventListener("input",rSum));
+["#tel","#qtel"].forEach(s=>$(s).addEventListener("input",e=>{e.target.value=fmt(e.target.value)}));
+$("#form").addEventListener("submit",e=>{e.preventDefault();const ad=$("#ad").value.trim(),tel=$("#tel").value,cad=$("#cad").value.trim(),yas=$("#yas").value;let m="";
+ if(!sel.k)m="Bir branş seçin.";else if(!sel.kim)m="Kimin için olduğunu seçin.";else if(!sel.t)m="Bir gün seçin.";else if(!sel.s)m="Bir saat seçin.";
+ else if(sel.kim==="cocuk"&&(!cad||!yas))m="Çocuğun adını ve yaşını yazın.";else if(ad.length<3)m=sel.kim==="cocuk"?"Veli adını ve soyadını yazın.":"Adınızı ve soyadınızı yazın.";
+ else if(dg(tel).length!==11)m="Telefon numarası 11 haneli olmalı.";else if(!$("#kvkk").checked)m="KVKK metnini onaylayın.";else if(taken(sel.k,sel.t,sel.s))m="Bu saat az önce alındı, başka saat seçin.";
+ $("#err").textContent=m;if(m)return;
+ const r={id:"M-"+(101+data.length),k:sel.k,t:sel.t,s:sel.s,kim:sel.kim,cocuk:sel.kim==="cocuk"?cad:"",yas:sel.kim==="cocuk"?yas:"",ad,tel,not:$("#not").value.trim(),d:"bekliyor"};data.push(r);save();
+ $("#fb").innerHTML=`<div class="done"><div class="sh" style="margin:0"><div class="k">Kaydınız alındı · ${esc(r.id)}</div></div><div class="big">${tr(r.t)} · ${esc(r.s)}</div><div style="font:italic 400 24px var(--d);color:var(--coral)">${esc(B[r.k].ad)} deneme dersi</div>
+  <dl class="dd">${r.kim==="cocuk"?`<div><dt>Öğrenci</dt><dd>${esc(r.cocuk)} · ${esc(r.yas)} yaş</dd></div><div><dt>Veli</dt><dd>${esc(r.ad)}</dd></div>`:`<div><dt>Öğrenci</dt><dd>${esc(r.ad)}</dd></div>`}
+  <div><dt>Telefon</dt><dd>${esc(r.tel)}</dd></div><div><dt>Branş</dt><dd>${esc(B[r.k].ad)}</dd></div><div><dt>Tarih</dt><dd>${trL(r.t)}</dd></div><div><dt>Saat</dt><dd>${esc(r.s)}</dd></div>${r.not?`<div><dt>Not</dt><dd>${esc(r.not)}</dd></div>`:""}<div><dt>Durum</dt><dd>${badge("bekliyor")}</dd></div></dl>
+  <p style="margin-top:16px;color:var(--mut)">Ekibimiz onaylayınca sizi arayacak. Durumu "Kaydımı sorgula" bölümünden telefon numaranızla da görebilirsiniz.</p>
+  <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn line" type="button" id="again">Yeni kayıt</button><a class="btn sea" href="#branslar">Branşlara dön</a></div></div>`;
+ $("#qtel").value=r.tel;$("#qf").requestSubmit();$("#again").addEventListener("click",()=>location.reload());
+ requestAnimationFrame(()=>{scrollTo({top:$("#fb").getBoundingClientRect().top+scrollY-96,behavior:"smooth"})})});
+$("#qf").addEventListener("submit",e=>{e.preventDefault();const t=dg($("#qtel").value);const r=data.filter(x=>dg(x.tel)===t).sort((a,b)=>(a.t+a.s).localeCompare(b.t+b.s));
+ $("#qr").innerHTML=t.length!==11?'<p class="err">11 haneli numaranızı yazın.</p>':!r.length?'<p style="color:var(--mut)">Bu numarayla kayıt yok.</p>':r.map(x=>`<div class="row"><b>${tr(x.t)} · ${esc(x.s)}</b> — ${esc(B[x.k].ad)}<br><span style="color:var(--mut)">${esc(stu(x))}</span><br>${badge(x.d)}</div>`).join("")});
+
+/* personel */
+let au=false,ft="all";try{au=sessionStorage.getItem(KEY+"-a")==="1"}catch(e){}
+$("#lf").addEventListener("submit",e=>{e.preventDefault();if($("#ku").value.trim().toLowerCase()==="personel"&&$("#pw").value.trim()==="1234"){au=true;try{sessionStorage.setItem(KEY+"-a","1")}catch(e){}$("#le").textContent="";rPanel()}else $("#le").textContent="Kullanıcı adı veya şifre hatalı."});
+$("#lo").addEventListener("click",()=>{au=false;try{sessionStorage.removeItem(KEY+"-a")}catch(e){}rPanel()});
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{ft=b.dataset.f;document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-pressed",x===b));rList()}));
+$("#df").addEventListener("change",rList);
+function rPanel(){$("#lb").hidden=au;$("#pn").hidden=!au;if(!au)return;const c=k=>data.filter(r=>r.d===k).length;
+ $("#stats").innerHTML=[[c("bekliyor"),"Onay bekleyen","c"],[c("onay"),"Onaylanan",""],[data.filter(r=>r.kim==="cocuk"&&r.d!=="red").length,"Çocuk öğrenci",""],[data.length,"Toplam kayıt",""]].map(([n,l,x])=>`<div class="stat ${x}"><b>${n}</b><span>${l}</span></div>`).join("");
+ const ds=[...new Set(data.map(r=>r.t))].sort(),cur=$("#df").value;$("#df").innerHTML='<option value="">Tüm günler</option>'+ds.map(d=>`<option value="${d}" ${d===cur?"selected":""}>${trL(d)}</option>`).join("");rList()}
+function rList(){const dv=$("#df").value;const r=data.filter(x=>(ft==="all"||x.d===ft)&&(!dv||x.t===dv)).sort((a,b)=>(a.t+a.s).localeCompare(b.t+b.s));
+ $("#rows").innerHTML=r.length?r.map(x=>`<tr><td class="wh"><span class="w">${tr(x.t)} · ${esc(x.s)}</span><small>${GUN[fi(x.t).getDay()]}</small></td><td data-l="Branş">${esc(B[x.k].ad)}</td><td data-l="Öğrenci">${x.kim==="cocuk"?`${esc(x.cocuk)}<small>${esc(x.yas)} yaş</small>`:"Yetişkin"}${x.not?`<small>${esc(x.not)}</small>`:""}</td><td data-l="Veli / kişi">${esc(x.ad)}</td><td data-l="Telefon">${esc(x.tel)}</td><td data-l="Durum">${badge(x.d)}</td><td class="ac"><div class="acts">${x.d==="bekliyor"?`<button class="ok" data-a="onay" data-id="${x.id}">Onayla</button><button class="no" data-a="red" data-id="${x.id}">Reddet</button>`:`<button data-a="bekliyor" data-id="${x.id}">Geri al</button>`}</div></td></tr>`).join(""):'<tr><td colspan="7" class="empty">Bu filtrede kayıt yok.</td></tr>'}
+$("#rows").addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const r=data.find(x=>x.id===b.dataset.id);if(!r)return;
+ if(b.dataset.a!=="red"&&r.d==="red"&&taken(r.k,r.t,r.s,r)){toast("Bu saat başka bir kayda verilmiş.");return}
+ r.d=b.dataset.a;save();rPanel();rSlots();toast(r.d==="onay"?r.ad+" için kayıt onaylandı":r.d==="red"?r.ad+" için kayıt reddedildi":"Kayıt tekrar bekleyene alındı")});
+
+rAll();show();
+}
+</script>
+</body>
+</html>

@@ -380,7 +380,8 @@ const stu=r=>r.kim==="cocuk"?`${r.cocuk} (${r.yas} yaş)`:"Kendisi";
 (()=>{const g=today.getDay(),n=new Date(),m=n.getHours()*60+n.getMinutes(),ds=iso(today);
  const open=g!==0&&m>=600&&m<1260;$("#openNow").innerHTML=`<i></i><span>${g===0?"Bugün kapalı · Pazartesi 10.00'da açılıyoruz":open?"Şu an açık · 21.00'e kadar":"Şu an kapalı · Açılış 10.00"}</span>`;if(!open)$("#openNow").style.color="#c98a1c";
  if(g===0){$("#todayList").innerHTML='<div class="row"><span>Pazar</span><b>Kapalı</b></div>';return}
- const L=[];Object.keys(B).forEach(k=>slotsOf(k,ds).slice(0,1).forEach(s=>L.push([s,k])));L.sort();
+ const L=[];Object.keys(B).forEach(k=>{const f=slotsOf(k,ds).find(s=>{const[h,mi]=s.split(".").map(Number);return h*60+mi>m});if(f)L.push([f,k])});L.sort();
+ if(!L.length){$("#todayList").innerHTML='<div class="row"><span>Bugünkü deneme dersleri bitti</span><b>Yarın görüşürüz</b></div>';return}
  $("#todayList").innerHTML=L.map(([s,k])=>`<div class="row"><span>${s} · ${B[k].ad}</span><b style="color:${taken(k,ds,s)?"#c2453a":"#2f8a5f"}">${taken(k,ds,s)?"Dolu":"Deneme var"}</b></div>`).join("")})();
 
 /* branşlar */
